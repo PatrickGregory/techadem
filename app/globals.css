@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.text-techadem-primary{
+  @apply text-[#00a6a6]
+}
+.bg-techadem-primary{
+  @apply bg-[#00a6a6]
+}
+.border-primary{
+  @apply border-2 border-[#00a6a6]
+}
